@@ -1,0 +1,83 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+
+  background-color: #94f1db;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #4da3ff;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #79bbff;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+h1 {
+  font-size: 2.8em;
+  font-weight: bold;
+  color: white;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+button, .btn {
+  border-radius: 8px !important;
+  padding: 0.6em 1.2em !important;
+  font-size: 1em;
+  font-weight: 500;
+  border: none !important;
+  cursor: pointer;
+  transition: opacity 0.2s ease-in-out;
+}
+
+button:hover,
+.btn:hover {
+  opacity: 0.8;
+}
+
+input, .form-control {
+  border-radius: 8px !important;
+  padding: 12px !important;
+  font-size: 1em !important;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #1a1a1a;
+    background-color: #ffffff;
+  }
+
+  body {
+    background: #ffffff;
+  }
+
+  a {
+    color: #0056d6;
+  }
+
+  a:hover {
+    color: #003d94;
+  }
+}
